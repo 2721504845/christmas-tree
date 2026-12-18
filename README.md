@@ -4,6 +4,9 @@
 
 **零外部依赖、离线可用、无外部图片/字体/音频请求**，直接双击 `index.html` 即可打开。
 
+**在线体验（GitHub Pages）：** <https://2721504845.github.io/christmas-tree/>  
+**源码仓库：** <https://github.com/2721504845/christmas-tree>
+
 ![最终效果](preview.png)
 
 ## 打开方式
