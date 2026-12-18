@@ -1,0 +1,5 @@
+# Local test output and OS files
+ref/
+.tmp-*
+Thumbs.db
+.DS_Store
